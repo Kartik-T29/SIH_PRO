@@ -1,0 +1,20 @@
+{
+  "request_type": "financial_analysis",
+  "timestamp": "2025-09-26T00:42:00.417750",
+  "customer_data": {
+    "analysis_period_months": 3,
+    "transaction_count": 24,
+    "financial_metrics": {
+      "monthly_income": 29191.67,
+      "income_stability_score": 94.34,
+      "income_variability": 0.0429,
+      "salary_dependency": 0.8828,
+      "debt_to_income_ratio": 0.3597,
+      "expense_to_income_ratio": 0.7865,
+      "disposable_income": 6232.67,
+      "average_balance": 32703.71,
+      "minimum_balance": 19342.0,
+      "balance_volatility": 7331.85
+    }
+  }
+}

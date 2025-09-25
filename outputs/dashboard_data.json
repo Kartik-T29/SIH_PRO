@@ -1,0 +1,73 @@
+{
+  "financial_analysis": {
+    "analysis_date": "2025-09-26T00:42:00.417750",
+    "data_period": {
+      "start_date": "2025-07-01T00:00:00",
+      "end_date": "2025-09-28T00:00:00",
+      "total_transactions": 24,
+      "months_analyzed": 3
+    },
+    "metrics": {
+      "avg_monthly_credits": 29191.67,
+      "income_stability": {
+        "coefficient_of_variation": 0.0429,
+        "salary_income_ratio": 0.8828,
+        "freelance_income_ratio": 0.1172,
+        "stability_score": 94.34,
+        "monthly_income_variance": 1567876.33
+      },
+      "debt_ratios": {
+        "debt_to_income_ratio": 0.3597,
+        "total_expense_to_income_ratio": 0.7865,
+        "monthly_debt_obligations": 10500.0,
+        "monthly_income": 29191.67,
+        "monthly_expenses": 22959.0,
+        "disposable_income": 6232.67
+      },
+      "balance_analysis": {
+        "average_balance": 32703.71,
+        "minimum_balance": 19342.0,
+        "maximum_balance": 47638.0,
+        "balance_volatility": 7331.85,
+        "balance_trend": "decreasing"
+      }
+    }
+  },
+  "model_input": {
+    "request_type": "financial_analysis",
+    "timestamp": "2025-09-26T00:42:00.417750",
+    "customer_data": {
+      "analysis_period_months": 3,
+      "transaction_count": 24,
+      "financial_metrics": {
+        "monthly_income": 29191.67,
+        "income_stability_score": 94.34,
+        "income_variability": 0.0429,
+        "salary_dependency": 0.8828,
+        "debt_to_income_ratio": 0.3597,
+        "expense_to_income_ratio": 0.7865,
+        "disposable_income": 6232.67,
+        "average_balance": 32703.71,
+        "minimum_balance": 19342.0,
+        "balance_volatility": 7331.85
+      }
+    }
+  },
+  "prediction": {
+    "risk_category": "Very Low Risk",
+    "risk_score": 0.0,
+    "risk_factors": [],
+    "risk_color": "#00FF00",
+    "approval_probability": 100,
+    "recommendation": "Loan application can be approved with preferential rates",
+    "confidence_level": "Low",
+    "prediction_timestamp": "2025-09-26T00:42:00.417750",
+    "analysis_period_months": 3,
+    "transaction_count": 24
+  },
+  "pipeline_status": "completed",
+  "files_generated": [
+    "./outputs\\model_input_payload.json",
+    "./outputs\\prediction_results.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "risk_category": "Very Low Risk",
+  "risk_score": 0.0,
+  "risk_factors": [],
+  "risk_color": "#00FF00",
+  "approval_probability": 100,
+  "recommendation": "Loan application can be approved with preferential rates",
+  "confidence_level": "Low",
+  "prediction_timestamp": "2025-09-26T00:42:00.417750",
+  "analysis_period_months": 3,
+  "transaction_count": 24
+}

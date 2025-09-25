@@ -1,0 +1,25 @@
+Date,Transaction_Type,Amount,Description,Closing_Balance
+2025-07-01,Credit,25993,Salary,35993
+2025-07-05,Debit,8000,Rent,27993
+2025-07-07,Debit,2500,EMI,25493
+2025-07-09,Debit,3474,Other Spending,19342
+2025-07-12,Debit,3071,Other Spending,26235
+2025-07-15,Credit,1889,Freelance,27382
+2025-07-16,Debit,3419,Other Spending,22816
+2025-07-27,Credit,1924,Freelance,29306
+2025-08-01,Credit,25483,Salary,44825
+2025-08-03,Debit,2500,EMI,34325
+2025-08-06,Debit,8000,Rent,36825
+2025-08-11,Debit,4394,Other Spending,21804
+2025-08-18,Credit,1799,Freelance,36593
+2025-08-20,Debit,6559,Other Spending,26198
+2025-08-25,Credit,469,Freelance,34794
+2025-08-27,Debit,3836,Other Spending,32757
+2025-09-01,Credit,25834,Salary,47638
+2025-09-03,Debit,8000,Rent,39638
+2025-09-04,Debit,2500,EMI,37138
+2025-09-10,Debit,4947,Other Spending,36375
+2025-09-12,Credit,2665,Freelance,39803
+2025-09-20,Debit,2898,Other Spending,28698
+2025-09-22,Credit,1519,Freelance,41322
+2025-09-28,Debit,4779,Other Spending,31596
